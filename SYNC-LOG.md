@@ -46,6 +46,12 @@ rather than pushing on.
 
 ---
 
+## 2026-12-05 ET — redesign session — Google's own product copies switched off (Merchant Center, no site change)
+- Vishwak: keep anime off Google so Delivery time stays Fair. Data sources → Found by Google (kryptaa.com) → ⋮ → "Hide all automatically found products" → confirmed. Menu now offers "Show automatically found products".
+- Effect: only PRODUCTS SOURCE 1 (feed/google-merchant.xml, 69 in-stock listings) shows on Google. The Surprise Bag (900) was only a found-by-Google item, so it is hidden too (build-feed.js skips category 'bundle').
+- To undo: same menu → "Show automatically found products".
+
+
 ## 2026-12-05 ET — redesign session — Google re-found the anime jeans; archived them in Merchant Center (no site change)
 - As expected, Google's own crawl ("Found by Google", source www.kryptaa.com) re-added 6 anime jeans (ids 109, 110, 111, 115, 116, Six Eyes Gojo Satoru) and listed them as "In stock" even though the pages say PreOrder.
 - Archived those 6 in Merchant Center (Vishwak asked to keep anime off Google). Surprise Bag (900) left live. Source now shows 1 product + 6 archived. To bring them back: Products → View archived products → Unarchive.
