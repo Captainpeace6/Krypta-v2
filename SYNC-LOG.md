@@ -46,6 +46,12 @@ rather than pushing on.
 
 ---
 
+## 2026-12-05 ET — redesign session — Google re-found the anime jeans; archived them in Merchant Center (no site change)
+- As expected, Google's own crawl ("Found by Google", source www.kryptaa.com) re-added 6 anime jeans (ids 109, 110, 111, 115, 116, Six Eyes Gojo Satoru) and listed them as "In stock" even though the pages say PreOrder.
+- Archived those 6 in Merchant Center (Vishwak asked to keep anime off Google). Surprise Bag (900) left live. Source now shows 1 product + 6 archived. To bring them back: Products → View archived products → Unarchive.
+- Store quality US now: Delivery time Fair 8.9 days (was Low 19.7), shipping cost Great $5.87, overall Good. 0 not approved.
+
+
 ## 2026-11-25 ET — redesign session — Google list = in-stock only; Google Customer Reviews opt-in on thank-you (LIVE)
 - Why: Merchant Center store quality (US) rated Delivery time "Low" at 19.7 days (Fair needs <12.2). Vishwak: keep the anime pre-orders (30–45 day make time) on the website and Pinterest, but take them off Google Shopping.
 - Krypta-v2 build-feed.js: pre-order items are no longer written to feed/google-merchant.xml (114 → 69 listings, 20 products, 0 preorder). feed/pinterest.xml + pinterest.tsv still carry all 114. Website untouched.
